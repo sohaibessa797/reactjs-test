@@ -1,0 +1,44 @@
+$primary-color: #bf4080;
+$text-color: #fff;
+$hover-color: #ff5fa2;
+
+.navbar {
+  padding: 0px;
+
+  &__list {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 25px;
+    background-color: $primary-color;
+    color: $text-color;
+    border-radius: 14px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  }
+
+  &__link {
+    text-decoration: none;
+    font-size: 18px;
+    color: $text-color;
+    font-weight: 500;
+    transition: color 0.3s ease, transform 0.2s ease;
+
+    &:hover {
+      color: $hover-color;
+      transform: translateY(-2px);
+    }
+
+    &--button {
+      padding: 8px 15px;
+      background: lighten($primary-color, 10%);
+      border-radius: 9px;
+      font-weight: 600;
+
+      &:hover {
+        background: $hover-color;
+        color: #fff;
+      }
+    }
+  }
+}
